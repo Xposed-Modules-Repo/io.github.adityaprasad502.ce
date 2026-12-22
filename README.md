@@ -4,6 +4,8 @@ Unofficial Xposed module for ColorOS 17 (Android 17), developed and tested on On
 
 All modules are off by default. Enable only what you need in the app.
 
+**Download:** [Official Releases](https://github.com/Xposed-Modules-Repo/io.github.adityaprasad502.ce/releases) · [LSPosed Module Repo](https://modules.lsposed.org/module/io.github.adityaprasad502.ce)
+
 ## Requirements
 
 - Rooted ColorOS 17 (Android 17)
