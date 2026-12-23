@@ -14,10 +14,10 @@ Small tweaks that make ColorOS better, all in one simple app. Everything is off 
 ## Set up
 
 1. Install the app and turn on the module in your Xposed manager.
-2. Select both scopes: System UI (`com.android.systemui`) and Notification Manager (`com.oplus.notificationmanager`).
+2. Select all three scopes: System UI (`com.android.systemui`), Notification Manager (`com.oplus.notificationmanager`) and System Framework (`system`). If one isn't ticked, the app tells you which.
 3. Restart your phone, then open the app and follow the setup.
 
-After an update, open the app and tap **Restart System UI**.
+After an update, open the app and tap the restart button it offers. With root access it restarts your phone or System UI, whichever is needed. Without root, restart your phone.
 
 ## Features
 
@@ -25,25 +25,33 @@ After an update, open the app and tap **Restart System UI**.
 
 | Feature | What it does |
 |---|---|
-| **Battery health** | Measures health from real charges, keeps a year of charging history, and alerts you at a set level or temperature |
+| **Battery health** | Measures health from real charges, estimates how long a full battery lasts, keeps a year of charging history, and alerts you at a set level or temperature |
 | **Bypass charging** | Powers your phone straight from the charger at a set level, when the battery gets hot, or in apps you choose |
+| **Live charging stats** | Shows watts, current, temperature and time left on the lock screen and always-on display |
 | **Custom battery display** | Changes the battery level and charging speed you see, with optional decimals in the charging animation |
 
-### Lock screen and status bar
+### Privacy and security
 
 | Feature | What it does |
 |---|---|
-| **Live charging stats** | Shows watts, current, temperature and time left on the lock screen and always-on display |
 | **Shuffled PIN pad** | Moves the PIN numbers around each time the lock screen appears |
-| **Clock and date** | Adds the date or weekday next to the time, and keeps seconds on for longer |
+| **Clipboard access** | Lets the apps you choose, such as KDE Connect, read what you copy while they're in the background, and hides the "pasted from your clipboard" pop-up for apps you pick separately |
+| **Tracker-free links** | Removes tracking from links you copy or share, right on your phone. Very long copied text (over 8,192 characters) is left as it is |
+| **Screenshots anywhere** | Lets you screenshot, record and mirror the apps you choose (or all apps), even if they block it, and stops them getting Android's screenshot and recording notices |
 
-### Notifications and links
+### Notifications
 
 | Feature | What it does |
 |---|---|
 | **Notification extras** | Copies login codes with one tap, shows exact times, and improves notification history |
 | **Notification word filters** | Hides or replaces words, names and photos in notifications, always or on a schedule |
-| **Tracker-free links** | Removes tracking from links you copy, right on your phone |
+
+### Status bar
+
+| Feature | What it does |
+|---|---|
+| **Clock and date** | Adds the date or weekday next to the time, and keeps seconds on for longer |
+| **Network speed** | Restyles the speed in the status bar: download and upload apart, bits or bytes, text size, and hidden when idle |
 
 ### Sound
 
@@ -57,8 +65,10 @@ You can also back up all your settings to one file, add a Control Center tile an
 ## Good to know
 
 - **Use at your own risk.** There is no warranty, and I'm not responsible for bootloops, data loss, missed notifications or other problems. Keep a way to turn the module off, such as ADB or recovery.
-- **Safe mode:** if System UI keeps crashing, every feature is paused so your phone stays usable.
+- **Safe mode:** if System UI keeps crashing, features are paused so your phone stays usable. If your phone keeps restarting, the System Framework features pause too, and the app offers to turn them back on.
 - **Other phones:** features your phone doesn't support are marked in the app and stay off.
+- **Screenshots and clipboard:** both need System Framework, and only affect the apps you pick, unless you choose **All apps**. An app allowed to read in the background can see everything you copy, so pick only ones you trust. An app that can see your photos could still notice a new screenshot.
+- **Uninstalled apps:** they drop out of your app lists by themselves. A notification filter left with no apps is switched off, not deleted.
 - **PIN pad:** after a reboot, the numbers stay in their usual order until you unlock once.
 - **Battery:** the custom display only changes what you see. Charging limits and heat protection work as usual.
 - **Privacy:** your settings and activity stay on your phone. The app only goes online to check for updates and download tracker lists.
