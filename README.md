@@ -54,7 +54,7 @@ After an update, open the app and tap the restart button it offers, or restart y
 |---|---|
 | **Clock and date** | Adds the date or weekday next to the time, and keeps seconds on for longer. The date steps aside while a long live alert needs the room |
 | **Network speed** | Restyles the speed in the status bar: download and upload apart, bits or bytes, text size, and hidden when idle |
-| **Signal icon** | Puts the 5G or 4G label left or right of the signal bars or hides it, moves its `+` or `++` to the top right or, with the label on the left, over the bars, and hides the data arrows or the VoLTE or Vo5G mark. An icon with two SIMs stacked stays as it is |
+| **Signal icon** | Puts the 5G or 4G label left or right of the signal bars or hides it, moves its `+` or `++` to the top right or, with the label on the left, over the bars, and hides the data arrows (closing the space they keep beside the bars) or the VoLTE or Vo5G mark. It works with two separate icons and with the combined two-SIM icon |
 | **Status bar icons** | Hides Wi-Fi, mobile signal, battery, airplane mode, hotspot, location and other icons ColorOS has no switch for. Icons your phone's settings already hide stay hidden, and those settings aren't changed |
 
 ### Sound
