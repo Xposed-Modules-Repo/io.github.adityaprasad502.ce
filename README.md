@@ -4,22 +4,24 @@ Small tweaks that make ColorOS better, all in one simple app. Everything is off 
 
 ![Overview of the features](https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.adityaprasad502.ce/main/images/overview.jpg)
 
-**Download:** [GitHub Releases](https://github.com/Xposed-Modules-Repo/io.github.adityaprasad502.ce/releases) · [LSPosed Module Repo](https://modules.lsposed.org/module/io.github.adityaprasad502.ce)
+<p align="center">
+  <a href="https://github.com/Xposed-Modules-Repo/io.github.adityaprasad502.ce/releases/latest"><img alt="Download the latest APK from GitHub" src="https://img.shields.io/github/v/release/Xposed-Modules-Repo/io.github.adityaprasad502.ce?style=flat&amp;display_name=release&amp;label=Download%20APK%20from%20GitHub&amp;color=007EC6&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/Xposed-Modules-Repo/io.github.adityaprasad502.ce/releases"><img alt="Total downloads from GitHub" src="https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.adityaprasad502.ce/total?style=flat&amp;label=GitHub%20Downloads&amp;color=2EA44F&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://modules.lsposed.org/module/io.github.adityaprasad502.ce"><img alt="Get it on the LSPosed Module Repo" src="https://img.shields.io/badge/Get_it_on-LSPosed-FE7D37?style=flat&amp;logo=android&amp;logoColor=white"></a>
+</p>
 
 ## What you need
 
-- A rooted phone with ColorOS 17 (Android 17). Tested on OnePlus 13R.
+- A rooted phone with ColorOS 17 (Android 17)
 - LSPosed or Vector with `libxposed` API 102
 
 ## Set up
 
 1. Install the app and turn on the module in your Xposed manager.
-2. Select all three scopes: System UI (`com.android.systemui`), Notification Manager (`com.oplus.notificationmanager`) and System Framework (`system`). If one isn't ticked, the app tells you which.
+2. Select all three scopes: System UI, Notification Manager and System Framework.
 3. Restart your phone, then open the app and follow the setup.
 
-With notifications allowed, the app checks for a new version once a day and notifies you. Tap **Update** to download and install it in the app, or **See all changes** to read everything new since your version. **Skip** hides only that version.
-
-After an update, open the app and tap the restart button it offers, or restart your phone. It asks only for what changed, which may be nothing.
+The app checks for new versions twice a day if notifications are allowed, and can install them for you. After an update, tap the restart button if the app shows one.
 
 ## Features
 
@@ -27,35 +29,43 @@ After an update, open the app and tap the restart button it offers, or restart y
 
 | Feature | What it does |
 |---|---|
-| **Battery health** | Measures health from real charges, estimates how long a full battery lasts, keeps a year of charging history by month and day, and alerts you at a set level or temperature |
+| **Battery health** | Shows battery health and how long a full battery lasts, keeps a year of charging history, and has level and temperature alerts |
 | **Bypass charging** | Powers your phone straight from the charger at a set level, when the battery gets hot, or in apps you choose |
 | **Live charging stats** | Shows watts, current, temperature and time left on the lock screen and always-on display |
-| **Custom battery display** | Changes the battery level and charging speed you see, with optional decimals in the charging animation |
+| **Custom battery display** | Changes the battery level and charging speed you see. Charging itself works as usual |
 
-### Privacy and security
+### Screen and lock
 
 | Feature | What it does |
 |---|---|
-| **Shuffled PIN pad** | Moves the PIN numbers around each time the lock screen appears |
-| **Clipboard access** | Lets the apps you choose, such as KDE Connect, read what you copy while they're in the background, and hides the "pasted from your clipboard" pop-up for apps you pick separately |
-| **Tracker-free links** | Removes tracking from links you copy or share, right on your phone. Very long copied text (over 8,192 characters) is left as it is |
-| **Screenshots anywhere** | Lets you screenshot, record and mirror the apps you choose (or all apps), even if they block it, and stops them getting Android's screenshot and recording notices |
+| **PIN pad** | Moves the PIN numbers around (each lock, after a wrong PIN or after every number) and can stop keys lighting up when tapped. For a PIN screen lock |
+| **Wrong PIN log** | Tells you after unlocking if someone tried to get in, keeps when and how often, and can take their photo with the front camera, at the quality you pick. You choose how many photos to keep, mirror them or delete them. Nothing typed is kept |
+| **Lock down** | One tap, or a nightly schedule, turns off fingerprint and face until you enter your PIN, pattern or password, even past the night hours. The lock screen says it's locked down, and you can be told when it did |
+| **Caffeine** | A Control Center tile that stops the screen turning off for 5 or 15 minutes, an hour, or until you lock. A countdown, as a live alert if you like, lets you add time or stop it |
+
+### Privacy
+
+| Feature | What it does |
+|---|---|
+| **Clipboard access** | Lets apps you choose, such as KDE Connect, read what you copy from the background, and hides the paste pop-up |
+| **Tracker-free links** | Removes known tracking from links you copy or share, right on your phone |
+| **Screenshots anywhere** | Lets you screenshot, record and mirror apps that block it, and stops Android's screenshot and recording notices to them |
 
 ### Notifications
 
 | Feature | What it does |
 |---|---|
-| **Notification extras** | Copies login codes with one tap, shows exact times, and improves notification history |
+| **Notification extras** | Copies login codes with one tap, shows what time each notification came in, and improves notification history |
 | **Notification word filters** | Hides or replaces words, names and photos in notifications, always or on a schedule |
 
 ### Status bar
 
 | Feature | What it does |
 |---|---|
-| **Clock and date** | Adds the date or weekday next to the time, and keeps seconds on for longer. The date steps aside while a long live alert needs the room |
+| **Clock and date** | Adds the date or weekday next to the time, and keeps seconds on for longer |
 | **Network speed** | Restyles the speed in the status bar: download and upload apart, bits or bytes, text size, and hidden when idle |
-| **Signal icon** | Puts the 5G or 4G label left or right of the signal bars or hides it, moves its `+` or `++` to the top right or, with the label on the left, over the bars, and hides the data arrows (closing the space they keep beside the bars) or the VoLTE or Vo5G mark. It works with two separate icons and with the combined two-SIM icon |
-| **Status bar icons** | Hides Wi-Fi, mobile signal, battery, airplane mode, hotspot, location and other icons ColorOS has no switch for. Icons your phone's settings already hide stay hidden, and those settings aren't changed |
+| **Signal icon** | Moves or hides the 5G or 4G label and its `+`, and hides the data arrows or the VoLTE mark |
+| **Status bar icons** | Hides Wi-Fi, battery, hotspot, location and other icons ColorOS has no switch for |
 
 ### Sound
 
@@ -64,32 +74,30 @@ After an update, open the app and tap the restart button it offers, or restart y
 | **Sound for each app** | Plays each app on the output you pick, with a volume slider for each device |
 | **Pause on mute** | Pauses your music or video when the volume hits zero |
 
-You can also back up all your settings to one file, add a Control Center tile and hide the app icon.
+**Storage and backup**, in the app's settings, saves your settings, charging history and wrong PIN log in one file and brings them back. It also shows what takes up space, and can reset the app. Android's **Clear data** button for this app opens the same page.
+
+You can also add a Control Center tile and hide the app icon.
 
 ## Permissions
 
-Here is everything the app asks for, and why. The app's settings show which of the ones you choose are allowed. The two daily checks each have a switch: **Tell me about new versions** in the app's settings, and **Update lists daily** in Tracker-free links. **Tell me when lists change**, under it, turns off only the notification.
+The background checks are **Tell me about new versions** in the app's settings and **Update lists daily** in Tracker-free links.
 
-| Permission | What it's for | If you don't need it |
-|---|---|---|
-| **Internet** | Looking for and downloading new versions, and downloading tracker lists. Nothing about you is uploaded | Turn off the daily checks. The app still looks for a new version when you open it |
-| **View network connections** | Lets the daily checks wait until you're online | Turn off the daily checks |
-| **Run at startup** | Keeps the daily checks going after a restart | Turn off the daily checks |
-| **Notifications** | Telling you about a new version | Don't allow it, or turn off **Tell me about new versions** |
-| **Install unknown apps** | Installing a new version when you tap **Update** | Leave it off and download updates from GitHub Releases |
-| **Update without asking** | Can spare you Android's install question for this app's own updates | Nothing to do: it only works if you allow installing |
-| **Root access** (optional) | Restarting your phone or System UI for you | Don't allow it, and restart your phone yourself |
+<table>
+  <tr><th>Permission</th><th>What it's for</th><th>If you don't need it</th></tr>
+  <tr><td><b>Internet</b></td><td>New versions and tracker lists. Nothing about you is uploaded</td><td rowspan="2">Turn off the background checks</td></tr>
+  <tr><td><b>View network connections</b>, <b>Run at startup</b></td><td>Running the background checks while you're online, also after a restart</td></tr>
+  <tr><td><b>Notifications</b></td><td>Telling you about a new version, and the Caffeine live alert</td><td>Don't allow it</td></tr>
+  <tr><td><b>Live alerts</b></td><td>Showing the Caffeine countdown in the status bar</td><td>Leave it off; it stays a normal notification</td></tr>
+  <tr><td><b>Install unknown apps</b>, <b>Update without asking</b></td><td>Installing a new version from inside the app</td><td>Download it from GitHub Releases</td></tr>
+  <tr><td><b>Root access</b> (optional)</td><td>Restarting your phone or System UI for you</td><td>Restart it yourself</td></tr>
+</table>
 
 ## Good to know
 
 - **Use at your own risk.** There is no warranty, and I'm not responsible for bootloops, data loss, missed notifications or other problems. Keep a way to turn the module off, such as ADB or recovery.
-- **Safe mode:** if System UI keeps crashing, whatever the cause, features are paused so your phone stays usable. If your phone keeps restarting, the System Framework features pause too, and the app offers to turn them back on.
-- **Other phones:** features your phone doesn't support are marked in the app and stay off.
-- **Screenshots and clipboard:** both need System Framework, and only affect the apps you pick, unless you choose **All apps**. An app allowed to read in the background can see everything you copy, so pick only ones you trust. An app that can see your photos could still notice a new screenshot.
-- **Uninstalled apps:** they drop out of your app lists by themselves. A notification filter left with no apps is switched off, not deleted.
-- **PIN pad:** after a reboot, the numbers stay in their usual order until you unlock once.
-- **Battery:** the custom display only changes what you see. Charging limits and heat protection work as usual.
-- **Privacy:** your settings and activity stay on your phone.
+- **Safe mode:** if System UI or your phone keeps crashing, the app pauses its own features in case they're the cause. If something else is behind it, the crashes may carry on.
+- **Other phones:** some features may not work on yours. The app tries to spot and mark those, but it can miss some.
+- **Privacy:** your settings and activity stay on your phone. An app allowed to read the clipboard sees everything you copy, so pick only ones you trust.
 
 This is an unofficial project, not affiliated with OPPO or OnePlus. ColorOS is a trademark of OPPO.
 
