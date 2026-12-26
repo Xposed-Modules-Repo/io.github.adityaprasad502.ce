@@ -29,7 +29,7 @@ The app checks for new versions twice a day if notifications are allowed, and ca
 
 | Feature | What it does |
 |---|---|
-| **Battery health** | Shows battery health and how long a full battery lasts, keeps a year of charging history, and has level and temperature alerts |
+| **Battery health** | Shows battery health and how long a full battery lasts and a full charge takes, keeps a year of charging history, and has level and temperature alerts |
 | **Bypass charging** | Powers your phone straight from the charger at a set level, when the battery gets hot, or in apps you choose |
 | **Live charging stats** | Shows watts, current, temperature and time left on the lock screen and always-on display |
 | **Custom battery display** | Changes the battery level and charging speed you see. Charging itself works as usual |
