@@ -26,7 +26,7 @@ The app checks for new versions twice a day if notifications are allowed, and ca
 
 | Feature | What it does |
 |---|---|
-| **Battery health** | Shows battery health, comparing your phone's figure with one worked out from your charges, and how long a full battery lasts and a full charge takes. Keeps a year of charging history with charging speeds, and has level and temperature alerts |
+| **Battery health** | Shows battery health, comparing your phone's figure with one worked out from your charges, and how long a full battery lasts and a charge takes, up to your charge limit. Keeps a year of charging history with charging speeds and graphs that open full screen and zoom, and has level and temperature alerts |
 | **Bypass charging** | Powers your phone straight from the charger at a set level, when the battery gets hot, or in apps you choose. Can also let you turn Smart rapid charging on for one charge by holding the charging animation, and off by holding again |
 | **Live charging stats** | Shows watts, current, temperature and time left on the lock screen and always-on display |
 | **Custom battery display** | Changes the battery level and charging speed you see. Charging itself works as usual |
@@ -46,7 +46,7 @@ The app checks for new versions twice a day if notifications are allowed, and ca
 |---|---|
 | **Clipboard access** | Lets apps you choose, such as KDE Connect, read what you copy from the background, and hides the paste pop-up. Each covers only the apps you pick, or every app except some |
 | **Tracker-free links** | Removes known tracking from links you copy or share, right on your phone |
-| **Screenshots anywhere** | Lets you screenshot, record and mirror apps that block it, and stops Android's screenshot and recording notices to them, in only the apps you pick or every app except some |
+| **Screenshots anywhere** | Lets you screenshot, record and mirror apps that block it, without Android telling them. Covers only the apps you pick, or every app except some |
 
 ### Notifications
 
