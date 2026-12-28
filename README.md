@@ -40,6 +40,13 @@ The app checks for new versions twice a day if notifications are allowed, and ca
 | **Lock down** | One tap, or a nightly schedule, turns off fingerprint and face until you enter your PIN, pattern or password, even past the night hours. The lock screen says it's locked down, and you can be told when it did |
 | **Caffeine** | A Control Center tile that stops the screen turning off for 5 minutes up to 3 hours, or until you lock. A countdown, as a live alert if you like, lets you add time or stop it |
 
+### Apps
+
+| Feature | What it does |
+|---|---|
+| **Share without floating** | ColorOS can open apps in a floating window when you share to them. The ones you choose open full screen instead. Needed only while ColorOS's "Share via floating window" is on |
+| **App update screen** | When an app updates while it's open, shows its icon, name and version and who is updating it, in the app's own colors, instead of a white flash |
+
 ### Privacy
 
 | Feature | What it does |
