@@ -14,14 +14,14 @@ body:
     attributes:
       label: App version
       description: In the app's settings, under About
-      placeholder: 1.6.0
+      placeholder: 1.7.0
     validations:
       required: true
   - type: input
     id: phone
     attributes:
       label: Phone and ColorOS version
-      placeholder: OnePlus 15, ColorOS 17.0.0
+      placeholder: OnePlus 13R, ColorOS 17.0.0
     validations:
       required: true
   - type: input
