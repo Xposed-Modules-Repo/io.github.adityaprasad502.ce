@@ -1,11 +1,9 @@
-# ColorOS Enhancer
-
 Small tweaks that make ColorOS better, all in one app. Everything is off until you turn it on.
 
-[![Overview of the features, with the downloads so far](https://raw.githubusercontent.com/adityaprasad502/CE-Xposed/stats/overview.svg)](https://github.com/Xposed-Modules-Repo/io.github.adityaprasad502.ce)
+[![ColorOS Enhancer: overview of the features, with the downloads so far](https://raw.githubusercontent.com/adityaprasad502/CE-Xposed/stats/overview.svg)](https://github.com/Xposed-Modules-Repo/io.github.adityaprasad502.ce)
 
 <p align="center">
-  <a href="https://github.com/Xposed-Modules-Repo/io.github.adityaprasad502.ce/releases/latest"><img alt="Download the latest APK from GitHub" src="https://shieldcn.dev/badge/dynamic/json.svg?url=https%3A%2F%2Fapi.github.com%2Frepos%2FXposed-Modules-Repo%2Fio.github.adityaprasad502.ce%2Freleases%2Flatest&amp;query=%24.name&amp;prefix=v&amp;size=lg&amp;color=FF4D12&amp;split=true&amp;labelColor=F1ECE1&amp;labelTextColor=161412&amp;logo=github&amp;logoColor=161412&amp;label=Download%20the%20latest%20APK"></a>
+  <a href="https://github.com/Xposed-Modules-Repo/io.github.adityaprasad502.ce/releases/latest"><img alt="Download the latest APK from GitHub" src="https://shieldcn.dev/badge/dynamic/json.svg?url=https%3A%2F%2Fapi.github.com%2Frepos%2FXposed-Modules-Repo%2Fio.github.adityaprasad502.ce%2Freleases%2Flatest&amp;query=%24.name&amp;prefix=v&amp;size=sm&amp;color=FF4D12&amp;split=true&amp;labelColor=F1ECE1&amp;labelTextColor=161412&amp;logo=github&amp;logoColor=161412&amp;label=Download%20the%20latest%20APK"></a>
 </p>
 
 ## Get started
